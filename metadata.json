@@ -1,0 +1,6 @@
+{
+  "name": "Voltek Elektrik",
+  "description": "Voltek Elektrik Şirketi için modern ve dinamik kurumsal web sitesi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
